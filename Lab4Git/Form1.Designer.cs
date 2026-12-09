@@ -18,6 +18,9 @@
             this.lblInfo = new System.Windows.Forms.Label();
             this.btnNext = new System.Windows.Forms.Button();
             this.btnExit = new System.Windows.Forms.Button();
+            this.tbNumber = new System.Windows.Forms.TextBox();
+            this.btnCalc = new System.Windows.Forms.Button();
+
             this.SuspendLayout();
             // 
             // lblInfo
@@ -50,9 +53,29 @@
             this.btnExit.UseVisualStyleBackColor = true;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
             // 
+            // tbNumber
+            // 
+            this.tbNumber.Location = new System.Drawing.Point(60, 240);
+            this.tbNumber.Name = "tbNumber";
+            this.tbNumber.Size = new System.Drawing.Size(170, 22);
+            this.tbNumber.TabIndex = 3;
+            // 
+            // btnCalc
+            // 
+            this.btnCalc.Location = new System.Drawing.Point(60, 275);
+            this.btnCalc.Name = "btnCalc";
+            this.btnCalc.Size = new System.Drawing.Size(170, 40);
+            this.btnCalc.TabIndex = 4;
+            this.btnCalc.Text = "Сумма чисел от 1 до N";
+            this.btnCalc.UseVisualStyleBackColor = true;
+            this.btnCalc.Click += new System.EventHandler(this.btnCalc_Click);
+
+            // 
             // Form1
             // 
-            this.ClientSize = new System.Drawing.Size(300, 260);
+            this.ClientSize = new System.Drawing.Size(300, 340);
+            this.Controls.Add(this.btnCalc);
+            this.Controls.Add(this.tbNumber);
             this.Controls.Add(this.btnExit);
             this.Controls.Add(this.btnNext);
             this.Controls.Add(this.lblInfo);
@@ -67,5 +90,8 @@
         private System.Windows.Forms.Label lblInfo;
         private System.Windows.Forms.Button btnNext;
         private System.Windows.Forms.Button btnExit;
+        private System.Windows.Forms.TextBox tbNumber;
+        private System.Windows.Forms.Button btnCalc;
+
     }
 }

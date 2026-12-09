@@ -23,5 +23,24 @@ namespace Lab4Git
         {
             Application.Exit();
         }
+        // Вычисление суммы чисел от 1 до N
+        private void btnCalc_Click(object sender, EventArgs e)
+        {
+            int n;
+            if (int.TryParse(tbNumber.Text, out n))
+            {
+                long sum = (long)n * (n + 1) / 2;
+                MessageBox.Show("Сумма чисел от 1 до " + n + " = " + sum,
+                                "Результат", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                MessageBox.Show("Введите целое число!", "Ошибка",
+                                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
     }
+
+
 }
