@@ -31,7 +31,7 @@
             this.lblInfo.Name = "lblInfo";
             this.lblInfo.Size = new System.Drawing.Size(150, 24);
             this.lblInfo.TabIndex = 0;
-            this.lblInfo.Text = "Текст из ветви main";
+            this.lblInfo.Text = "Текст из ветви Conflict";
 
             // 
             // btnNext
