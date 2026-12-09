@@ -32,6 +32,8 @@ namespace Lab4Git
                 long sum = (long)n * (n + 1) / 2;
                 MessageBox.Show("Сумма чисел от 1 до " + n + " = " + sum,
                                 "Результат", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                tbNumber.Clear();
+
             }
             else
             {
