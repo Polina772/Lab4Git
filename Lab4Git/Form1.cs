@@ -42,6 +42,13 @@ namespace Lab4Git
             }
         }
 
+        // Открытие формы настроек
+        private void btnSettings_Click(object sender, EventArgs e)
+        {
+            SettingsForm sf = new SettingsForm();
+            sf.ShowDialog(); // ShowDialog блокирует главную форму, пока настройки открыты
+        }
+
     }
 
 

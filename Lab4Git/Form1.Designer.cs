@@ -19,6 +19,7 @@
             this.btnNext = new System.Windows.Forms.Button();
             this.btnExit = new System.Windows.Forms.Button();
             this.tbNumber = new System.Windows.Forms.TextBox();
+            this.btnSettings = new System.Windows.Forms.Button();
             this.btnCalc = new System.Windows.Forms.Button();
 
             this.SuspendLayout();
@@ -70,16 +71,27 @@
             this.btnCalc.Text = "Сумма чисел от 1 до N";
             this.btnCalc.UseVisualStyleBackColor = true;
             this.btnCalc.Click += new System.EventHandler(this.btnCalc_Click);
+            // 
+            // btnSettings
+            // 
+            this.btnSettings.Location = new System.Drawing.Point(60, 330);
+            this.btnSettings.Name = "btnSettings";
+            this.btnSettings.Size = new System.Drawing.Size(170, 40);
+            this.btnSettings.TabIndex = 5;
+            this.btnSettings.Text = "Настройки";
+            this.btnSettings.UseVisualStyleBackColor = true;
+            this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
 
             // 
             // Form1
             // 
-            this.ClientSize = new System.Drawing.Size(300, 340);
+            this.ClientSize = new System.Drawing.Size(300, 450);
             this.Controls.Add(this.btnCalc);
             this.Controls.Add(this.tbNumber);
             this.Controls.Add(this.btnExit);
             this.Controls.Add(this.btnNext);
             this.Controls.Add(this.lblInfo);
+            this.Controls.Add(this.btnSettings);
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Лабораторная 4";
@@ -93,6 +105,7 @@
         private System.Windows.Forms.Button btnExit;
         private System.Windows.Forms.TextBox tbNumber;
         private System.Windows.Forms.Button btnCalc;
+        private System.Windows.Forms.Button btnSettings;
 
     }
 }
